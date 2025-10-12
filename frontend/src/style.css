@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Glassmorphism helpers */
+.glass-card {
+  @apply rounded-card bg-white/60 dark:bg-slate-800/50 backdrop-blur-md shadow-glass border border-white/30 dark:border-slate-700/40;
+}
+
+.glass-chip {
+  @apply rounded-full bg-white/40 dark:bg-slate-700/40 backdrop-blur-md px-3 py-1 text-sm text-slate-700 dark:text-slate-200 border border-white/30 dark:border-slate-600/40 shadow-soft;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-accent text-white hover:bg-accent-600 active:bg-accent-700 transition-colors shadow-soft px-4 py-2;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center rounded-full bg-white/40 dark:bg-slate-700/40 text-slate-700 dark:text-slate-100 hover:bg-white/60 dark:hover:bg-slate-600/50 backdrop-blur-md border border-white/30 dark:border-slate-600/40 px-4 py-2;
+}
